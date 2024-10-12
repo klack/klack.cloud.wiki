@@ -133,8 +133,19 @@ nano vpn.conf
 - Create a **password**
 - Enter it again
 - Installation will begin
-  ![SSH Host Auth](img/pi/ps-setup.png)
-  ![SSH Host Auth](img/pi/ps-pulling.png)
-  ![SSH Host Auth](img/pi/ps-setup-mid.png)
+  ![Setup start](img/pi/ps-setup.png)
+  ![Pulling images](img/pi/ps-pulling.png)
+  ![Mid setup](img/pi/ps-setup-mid.png)
+- You be prompted to enter a Plex claim token.  Visit https://plex.tv/claim to create a token.  Create an account if you do not already have one.
+- Paste in your Plex claim token
+  ![Plex Token](img/pi/ps-plex.png)
 ### Finishing Setup
+- You'll see a message that says "Finish setup at http://192.168.x.x"
+![Setup finished](img/pi/ps-setup-finished.png) 
+- Visit this webpage in a browser to finish setup
+![Final steps](img/pi/ff-final-steps.png)
+- Edit your hosts file located at `C:\Windows\System32\drivers\etc\hosts`
+- You may first need to drag it to the desktop before editing and then drag it back
+![Hosts File](img/pi/hosts.png)
 ### Your Home Page
+![Home Page](img/pi/home-page.png) 
