@@ -144,8 +144,10 @@ nano vpn.conf
 ![Setup finished](img/pi/ps-setup-finished.png) 
 - Visit this webpage in a browser to finish setup
 ![Final steps](img/pi/ff-final-steps.png)
+- 
 - Edit your hosts file located at `C:\Windows\System32\drivers\etc\hosts`
 - You may first need to drag it to the desktop before editing and then drag it back
+- Paste in the contents from your download
 ![Hosts File](img/pi/hosts.png)
 ### Your Home Page
 ![Home Page](img/pi/home-page.png) 
