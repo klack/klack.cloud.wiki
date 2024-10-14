@@ -90,8 +90,7 @@ We need to install some base programs, and docker.
   ```bash
   sudo apt install ca-certificates curl uidmap openssl jq xxd -y && \
   curl -fsSL https://get.docker.com -o get-docker.sh && \
-  sudo sh ./get-docker.sh && sudo usermod -aG docker $USER && newgrp docker && \
-  docker run hello-world
+  sudo sh ./get-docker.sh && sudo usermod -aG docker $USER && newgrp docker
   ```
 - Wait a few minutes for install to complete
 - We should see a success message  
