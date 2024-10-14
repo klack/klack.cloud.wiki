@@ -127,5 +127,5 @@ We need to install some base programs, and docker.
   ![Run dialog](img/pi/win-run.png)
 - Paste in the contents from your download and save  
   ![Hosts File](img/pi/hosts.png)
-### Your Home Page
-![Home Page](img/pi/home-page.png) 
+- The webpage will automatically refresh and send you to your homepage  
+  ![Home Page](img/pi/home-page.png) 
