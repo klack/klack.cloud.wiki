@@ -123,7 +123,7 @@ We need to install some base programs, and docker.
 - Paste in your Plex claim token and press enter
 ### Finishing Setup
 ![Setup finished](img/pi/ps-setup-finished.png)
-- You'll see a message that says "Finish setup at http://192.168.x.x"  
+- You'll see a message that says "Finish setup at http://"  
 - Visit this webpage in a browser to finish setup  
 ![Final steps](img/pi/ff-final-steps.png)
 - On Windows press the **Win** + **R** keys  
