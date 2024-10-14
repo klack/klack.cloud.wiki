@@ -74,7 +74,6 @@ We now need to connect remotely to the Raspberry Pi to type in some commands.
 ### Connecting to the Raspberry Pi on Windows
 - Open **Windows PowerShell** on your PC
 - Type `ssh your-username@cloud.local` and press enter  
-  ![SSH Host Auth](img/pi/ps-ssh-host-auth.png)  
   Type **yes** when prompted "Are you sure you want to continue connecting?"  
   Type in your **password**  
   ![SSH Host Auth](img/pi/ps-ssh-connected.png)
@@ -82,19 +81,12 @@ We now need to connect remotely to the Raspberry Pi to type in some commands.
 ### Install Pre-requisite software
 We need to install some base programs, and docker.  
 - Copy and paste the following:
-  ```
-  sudo apt update
-  ```
-- Type in your **password** if prompted
-- Then copy and paste:
   ```bash
-  sudo apt install ca-certificates curl uidmap openssl jq xxd -y && \
+  sudo apt update && sudo apt install ca-certificates curl uidmap openssl jq xxd -y && \
   curl -fsSL https://get.docker.com -o get-docker.sh && \
   sudo sh ./get-docker.sh && sudo usermod -aG docker $USER && newgrp docker
   ```
 - Wait a few minutes for install to complete
-- We should see a success message  
-![SSH Host Auth](img/pi/ps-prereq-success.png)
 ### Install klack.cloud
 - Paste the following commands
   ```
