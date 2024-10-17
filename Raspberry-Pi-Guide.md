@@ -22,6 +22,7 @@ Look for a kit that includes all of these for about $129. You may need to buy a 
 - [ ] Port 443, 2283, and 32400 must be [forwarded to your machine](https://portforward.com/) from your router
 - [ ] To use "Download Managers," a [paid VPN subscription](https://protonvpn.com/) is required
   - Log in to your VPN provider and [download a WireGuard configuration file](https://protonvpn.com/support/wireguard-configurations/)
+  - Enable the "Port Forward" option when configuring
 
 ## Raspberry Pi Setup
 
