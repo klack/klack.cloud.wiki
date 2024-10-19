@@ -149,6 +149,7 @@ We need to install some base programs, including Docker.
   
   ![Hosts File](img/pi/hosts.png)
 
-- The webpage will automatically refresh and take you to your homepage.  
+- The webpage will automatically refresh and take you to your homepage.
+- Bookmark it.
 
   ![Home Page](img/pi/home-page.png)
