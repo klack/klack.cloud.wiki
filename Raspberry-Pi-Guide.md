@@ -115,7 +115,7 @@ We need to install some base programs, including Docker.
 - Installation will begin.  
   
   ![Setup start](img/pi/ps-setup.png)  
-  
+
 - Wait several minutes.
 - You will be prompted to enter a Plex claim token. Visit [https://plex.tv/claim](https://plex.tv/claim) to create a token. Create an account if you do not already have one.
 - Paste in your Plex claim token and press Enter.
