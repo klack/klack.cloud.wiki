@@ -142,6 +142,7 @@ We need to install some base programs, including Docker.
   powershell Start-Process notepad C:\Windows\System32\drivers\etc\hosts -Verb runAs
   ```
   Press **OK**.  
+  
   ![Run dialog](img/pi/win-run.png)
 
 - Paste in the contents from your download and save.  
