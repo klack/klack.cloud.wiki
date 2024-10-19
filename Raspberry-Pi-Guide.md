@@ -22,7 +22,6 @@ Look for a kit that includes all of these for about $129. You may need to buy a 
 - [ ] Port 443, 2283, and 32400 must be [forwarded to your machine](https://portforward.com/) from your router
 - [ ] To use "Download Managers," a [paid VPN subscription](https://protonvpn.com/) is required
   - Log in to your VPN provider and [download a WireGuard configuration file](https://protonvpn.com/support/wireguard-configurations/)
-  - Enable the "Port Forward" option when configuring
 
 ## Raspberry Pi Setup
 
@@ -104,28 +103,26 @@ We need to install some base programs, including Docker.
   Press `Ctrl-x` to exit.  
   
   ![SSH Host Auth](img/pi/ps-wgfile.png)
-
-- Now run:
+- Now run
   ```bash
   ./setup.sh
   ```
-
-- Enter your free No-IP **domain name**.
-- Create a **username** and **password**.
-- Installation will begin.  
+- Enter your free No-IP **domain name**.  
+- Create a **username** and **password**.  
   
+  Installation will begin.
   ![Setup start](img/pi/ps-setup.png)  
-
 - Wait several minutes.
 - You will be prompted to enter a Plex claim token. Visit [https://plex.tv/claim](https://plex.tv/claim) to create a token. Create an account if you do not already have one.
 - Paste in your Plex claim token and press Enter.
 
 ### Finishing Setup
-
   ![Setup finished](img/pi/ps-setup-finished.png)
-- You'll see a message that says "Finish setup at http://..."  
+- You'll see a message that says "Finish setup at http://"
+  
 - Visit this webpage in a browser to complete the setup.  
-  ![Final steps](img/pi/ff-final-steps.png)
+  
+![Final steps](img/pi/ff-final-steps.png)
 - On Windows, press the **Win** + **R** keys to open the **Run** dialog box.  
   Paste in the following command:
   ```powershell
@@ -133,7 +130,9 @@ We need to install some base programs, including Docker.
   ```
   Press **OK**.  
   ![Run dialog](img/pi/win-run.png)
+
 - Paste in the contents from your download and save.  
   ![Hosts File](img/pi/hosts.png)
-- The webpage will automatically refresh and take you to your homepage.  
+
+  The webpage will automatically refresh and take you to your homepage.  
   ![Home Page](img/pi/home-page.png)
