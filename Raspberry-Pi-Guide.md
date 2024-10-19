@@ -121,8 +121,8 @@ We need to install some base programs, including Docker.
 - You'll see a message that says "Finish setup at http://"
   
 - Visit this webpage in a browser to complete the setup.  
-  
-![Final steps](img/pi/ff-final-steps.png)
+
+  ![Final steps](img/pi/ff-final-steps.png)
 - On Windows, press the **Win** + **R** keys to open the **Run** dialog box.  
   Paste in the following command:
   ```powershell
