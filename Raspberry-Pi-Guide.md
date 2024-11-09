@@ -132,24 +132,3 @@ We need to install some base programs, including Docker.
 - You'll see a message that says "Finish setup at http://"
   
   ![Setup finished](img/pi/ps-setup-finished.png)
-
-- Visit this webpage in a browser to complete the setup.  
-
-  ![Final steps](img/pi/ff-final-steps.png)
-- On Windows, press the **Win** + **R** keys to open the **Run** dialog box.  
-  Paste in the following command:
-  ```powershell
-  powershell Start-Process notepad C:\Windows\System32\drivers\etc\hosts -Verb runAs
-  ```
-  Press **OK**.  
-  
-  ![Run dialog](img/pi/win-run.png)
-
-- Paste in the contents from your download and save.  
-  
-  ![Hosts File](img/pi/hosts.png)
-
-- The webpage will automatically refresh and take you to your homepage.
-- Bookmark it.
-
-  ![Home Page](img/pi/home-page.png)
