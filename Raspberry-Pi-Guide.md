@@ -129,6 +129,6 @@ We need to install some base programs, including Docker.
 - Paste in your Plex claim token and press Enter.
 
 ### Finishing Setup
-- You'll see a message that says "Finish setup at http://"
+- You'll see a message that says "Visit your homepage at http://192.168.1.x"
   
   ![Setup finished](img/pi/ps-setup-finished.png)
