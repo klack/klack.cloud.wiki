@@ -90,7 +90,7 @@ We need to install some base programs, including Docker.
 - Copy and paste the following:
   
   ```bash
-  sudo apt update && sudo apt install ca-certificates curl uidmap openssl jq xxd -y && \
+  sudo apt update && sudo apt install ca-certificates curl uidmap openssl jq xxd uuid-runtime -y && \
   curl -fsSL https://get.docker.com -o get-docker.sh && \
   sudo sh ./get-docker.sh && sudo usermod -aG docker $USER && newgrp docker
   ```
