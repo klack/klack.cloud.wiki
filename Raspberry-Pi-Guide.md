@@ -80,6 +80,8 @@ We now need to connect remotely to the Raspberry Pi to enter some commands.
   Type **yes** when prompted "Are you sure you want to continue connecting?"  
   Enter your **password**.  
 
+  >⚠️ If you are re-installing from scratch, and receive the error "WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!", we need to delete a file.  Run `del C:\\Users\\username/.ssh/known_hosts`.  Replace "username" with your Windows username.  It is displayed in the error message.  
+  
   ![SSH Host Auth](img/pi/ps-ssh-connected.png)
 
 ### Install Prerequisite Software
